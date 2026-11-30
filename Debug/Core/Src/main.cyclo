@@ -1,0 +1,7 @@
+../Core/Src/main.c:110:6:stop_marquee	1
+../Core/Src/main.c:122:5:main	1
+../Core/Src/main.c:206:6:SystemClock_Config	3
+../Core/Src/main.c:265:13:MX_TIM7_Init	3
+../Core/Src/main.c:303:13:MX_GPIO_Init	1
+../Core/Src/main.c:400:6:HAL_SYSTICK_Callback	1
+../Core/Src/main.c:412:6:Error_Handler	1
